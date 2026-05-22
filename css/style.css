@@ -1,0 +1,256 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Helvetica Neue", Helvetica, Roboto, Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(rgba(245, 245, 245, 0.35), rgba(245, 245, 245, 0.35)), 
+                url('../img/shope.png') no-repeat center center fixed;
+    background-size: cover;
+    color: #222222;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.shopee-container {
+    width: 100%;
+    max-width: 460px;
+    display: flex;
+    flex-direction: column;
+    gap: 0; 
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.15);
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.shopee-header {
+    background-color: #ee4d2d; 
+    padding: 18px 24px;
+    border-bottom: 1px solid #d73d1e;
+    display: flex;             
+    justify-content: space-between; 
+    align-items: center;       
+}
+
+.shopee-logo {
+    color: #ffffff;
+    font-size: 1.6rem;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.sub-logo {
+    font-size: 0.9rem;
+    font-weight: normal;
+    border-left: 1px solid rgba(255, 255, 255, 0.5);
+    padding-left: 8px;
+    align-self: flex-end;
+    margin-bottom: 3px;
+}
+
+.shopee-icon-right {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0.95;
+}
+
+.shopee-card {
+    background-color: rgba(255, 255, 255, 0.98); 
+    padding: 30px 24px;
+    border: 1px solid #e8e8e8;
+    border-top: none;
+}
+
+.card-title {
+    font-size: 1.15rem;
+    font-weight: 500;
+    color: #222222;
+    margin-bottom: 24px;
+    border-bottom: 1px solid #f0f0f0;
+    padding-bottom: 12px;
+}
+
+/* Formulários e Inputs */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+label {
+    font-size: 0.875rem;
+    color: #555555;
+    font-weight: 600;
+}
+
+.input-wrapper {
+    display: flex;
+    align-items: center;
+    border: 1px solid #cccccc;
+    border-radius: 4px;
+    background-color: #ffffff;
+    transition: border-color 0.2s;
+}
+
+.input-wrapper:focus-within {
+    border-color: #ee4d2d;
+    box-shadow: 0 0 0 2px rgba(238, 77, 45, 0.1);
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    font-size: 0.95rem;
+    color: #222222;
+    background: transparent;
+    border: none;
+    outline: none;
+}
+
+.input-prefix {
+    padding-left: 12px;
+    font-size: 0.95rem;
+    color: #555555;
+    font-weight: bold;
+    user-select: none;
+}
+
+/* Remove setas padrão do input number */
+input::-webkit-outer-spin-button,
+input::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+input[type=number] {
+    -moz-appearance: textfield;
+}
+
+/* Erros de validação */
+.form-group.invalid .input-wrapper {
+    border-color: #ff424f;
+    background-color: #fffbfb;
+}
+
+.error-message {
+    font-size: 0.75rem;
+    color: #ff424f;
+    display: none;
+    margin-top: 4px;
+}
+
+.form-group.invalid .error-message {
+    display: block;
+}
+
+/* Botões Estilo Shopee */
+.btn-shopee-primary {
+    background-color: #ee4d2d;
+    color: #ffffff;
+    padding: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s;
+    width: 100%;
+    margin-top: 10px;
+}
+
+.btn-shopee-primary:hover {
+    background-color: #d73d1e;
+}
+
+.btn-shopee-secondary {
+    background-color: #ffffff;
+    color: #555555;
+    padding: 12px;
+    font-size: 0.95rem;
+    font-weight: 600;
+    border: 1px solid #cbd5e1;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+    width: 100%;
+}
+
+.btn-shopee-secondary:hover {
+    background-color: #f8f8f8;
+    border-color: #94a3b8;
+}
+
+/* Recibo da Shopee (Tela 2) */
+.receipt-container {
+    background-color: #fafafa;
+    border: 1px dashed #dddddd;
+    padding: 20px;
+    border-radius: 4px;
+    margin-bottom: 24px;
+}
+
+.receipt-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    font-size: 0.95rem;
+    color: #555555;
+}
+
+.receipt-divider {
+    border-top: 1px solid #e8e8e8;
+    margin: 10px 0;
+}
+
+.total-row {
+    padding-top: 14px;
+}
+
+.receipt-label-total {
+    font-weight: bold;
+    font-size: 1.05rem;
+    color: #222222;
+}
+
+.receipt-value-total {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #ee4d2d;
+}
+
+.text-danger {
+    color: #ff424f;
+    font-weight: 600;
+}
+
+.text-center {
+    text-align: center;
+}
+
+/* Controle de Exibição das Telas */
+.hidden {
+    display: none !important;
+}
+
+.shopee-card:not(.hidden) {
+    animation: fadeEffect 0.3s ease-in-out;
+}
+
+@keyframes fadeEffect {
+    from { opacity: 0; transform: scale(0.99); }
+    to { opacity: 1; transform: scale(1); }
+}

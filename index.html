@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Central do Vendedor - Painel de Lucros</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="shopee-container">
+        <header class="shopee-header">
+            <div class="shopee-logo">Shopee <span class="sub-logo"></span></div>
+            <div class="shopee-icon-right">
+                <svg viewBox="0 0 24 24" width="28" height="28" fill="#ffffff">
+                    <path d="M19 6h-2c0-2.76-2.24-5-5-5S7 3.24 7 6H5c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V8c0-1.1-.9-2-2-2zm-7-3c1.66 0 3 1.34 3 3H9c0-1.66 1.34-3 3-3zm7 17H5V8h14v12zm-7-8c-1.66 0-3-1.34-3-3H7c0 2.76 2.24 5 5 5s5-2.24 5-5h-2c0 1.66-1.34 3-3 3z"/>
+                </svg>
+            </div>
+        </header>
+
+        <section id="screen-form" class="shopee-card">
+            <div class="card-title">Calculadora de Taxas e Repasse</div>
+            <form id="calc-form" novalidate>
+                
+                <div class="form-group">
+                    <label for="product-price">Preço de Venda do Produto</label>
+                    <div class="input-wrapper">
+                        <span class="input-prefix">R$</span>
+                        <input type="number" id="product-price" step="0.01" min="0.01" placeholder="" required>
+                    </div>
+                    <span class="error-message">Por favor, insira o preço de venda.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="site-fee">Taxa de Comissão da Loja (%)</label>
+                    <div class="input-wrapper">
+                        <input type="text" id="site-fee" placeholder="" required>
+                    </div>
+                    <span class="error-message">Insira uma taxa válida entre 0% e 100%.</span>
+                </div>
+
+                <div class="form-group">
+                    <label for="additional-discount">Desconto ou Cupom Oferecido</label>
+                    <div class="input-wrapper">
+                        <span class="input-prefix">R$</span>
+                        <input type="number" id="additional-discount" step="0.01" min="0" placeholder="" required>
+                    </div>
+                    <span class="error-message">Insira um valor válido de desconto.</span>
+                </div>
+
+                <button type="submit" id="btn-calculate" class="btn-shopee-primary">Calcular Rendimento</button>
+            </form>
+        </section>
+
+        <section id="screen-result" class="shopee-card hidden">
+            <div class="card-title text-center">Resumo do Pedido </div>
+            
+            <div class="receipt-container">
+                <div class="receipt-row">
+                    <span class="receipt-label">Comissão Retida pela Loja:</span>
+                    <span id="fee-value" class="receipt-value text-danger">- R$ 0,00</span>
+                </div>
+                
+                <div class="receipt-divider"></div>
+                
+                <div class="receipt-row total-row">
+                    <span class="receipt-label-total">Valor Líquido a Receber:</span>
+                    <span id="final-profit" class="receipt-value-total">R$ 0,00</span>
+                </div>
+            </div>
+
+            <div class="action-footer">
+                <button type="button" id="btn-back" class="btn-shopee-secondary">Novo Cálculo</button>
+            </div>
+        </section>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
